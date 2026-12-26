@@ -21,6 +21,14 @@ https://eru-clarissa.github.io/
 - `/harmonia/privacy.html` … privacy policy (register this URL in Play Console)
 - `/undine/` … Undine (dilution calculator; English and Japanese)
 - `/undine/privacy.html` … privacy policy (register this URL in Play Console)
+- `/ariadne/` … Ariadne (flowchart and mind map)
+- `/ariadne/privacy.html` … privacy policy (register this URL in Play Console)
+- `/vesta/` … Vesta (churrasco and BBQ calculator; 39 languages)
+- `/vesta/privacy.html` … privacy policy (register this URL in Play Console)
+- `/minerva/` … Minerva (stair calculator; 39 languages)
+- `/minerva/privacy.html` … privacy policy (register this URL in Play Console)
+- `/lucia/` … Lucia (light meter; 39 languages)
+- `/lucia/privacy.html` … privacy policy (register this URL in Play Console)
 - `/privacy.html` … old URL, redirects to the new privacy policy
 - `/contact.html` … contact (all apps)
 
@@ -51,3 +59,15 @@ https://play.google.com/store/apps/details?id=com.eruclarissa.harmonia
 
 When Undine is published, replace "Google Play — Coming soon" in `undine/index.html` with:
 https://play.google.com/store/apps/details?id=com.eruclarissa.undine
+
+When Ariadne is published, replace "Google Play — Coming soon" in `ariadne/index.html` with:
+https://play.google.com/store/apps/details?id=com.eruclarissa.ariadne
+
+When Vesta is published, replace "Google Play — Coming soon" in `vesta/index.html` with:
+https://play.google.com/store/apps/details?id=com.eruclarissa.vesta
+
+When Minerva is published, replace "Google Play — Coming soon" in `minerva/index.html` with:
+https://play.google.com/store/apps/details?id=com.eruclarissa.minerva
+
+When Lucia is published, replace "Google Play — Coming soon" in `lucia/index.html` with:
+https://play.google.com/store/apps/details?id=com.eruclarissa.lucia
